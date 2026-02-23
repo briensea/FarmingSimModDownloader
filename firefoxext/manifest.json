@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "Farming Sim Mod Sender",
+  "version": "1.0",
+
+  "description": "Collects mod links and sends to local server",
+
+  "permissions": [
+    "tabs",
+    "http://localhost:8765/",
+    "https://www.farming-simulator.com/*"
+  ],
+
+  "browser_action": {
+    "default_popup": "popup.html"
+  }
+}

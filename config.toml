@@ -1,0 +1,15 @@
+[server]
+port = 8765
+
+[downloads]
+# Absolute path to your FS25 mods folder.
+# WSL2 example: /mnt/c/Users/YourName/Documents/My Games/FarmingSimulator2025/mods
+# Windows example: C:\Users\YourName\Documents\My Games\FarmingSimulator2025\mods
+# Linux/Mac example: /home/yourname/.local/share/FarmingSimulator2025/mods
+mods_dir = "/mnt/c/Users/Sean/Documents/My Games/FarmingSimulator2025/mods"
+
+# Max concurrent downloads. Keep low to avoid rate-limiting.
+max_workers = 3
+
+# File to track already-downloaded mods.
+history_file = "downloaded.json"
